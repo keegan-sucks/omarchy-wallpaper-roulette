@@ -1,18 +1,14 @@
 # Wallpaper Roulette
 
-An [Omarchy](https://omarchy.org) bar plugin that rotates through your wallpapers
-on a timer and **switches the theme to match each wallpaper** as it changes.
+Wallpaper Roulette picks a random wallpaper on a timer and switches [Omarchy](https://omarchy.org) to the theme named by its folder.
 
-Point it at a folder of wallpapers organized by theme and every rotation picks a
-random image, applies its theme, and sets that exact wallpaper. Leave the folder
-blank and it rotates through the built-in Omarchy wallpapers of every installed
-theme instead.
+Choose a folder organized by theme, or leave it blank to use the built-in wallpapers from all installed themes.
 
 ![preview](preview.png)
 
 ## How the theme matching works
 
-A wallpaper's theme is inferred from **the name of the folder that contains it**:
+Use the installed theme names as folder names.
 
 ```
 ~/.config/omarchy/backgrounds/
@@ -25,11 +21,7 @@ A wallpaper's theme is inferred from **the name of the folder that contains it**
     └── catGirl.png
 ```
 
-A wallpaper under `tokyo-night/` switches to the `tokyo-night` theme; one under
-`everforest/` switches to `everforest`, and so on. Folder names that aren't an
-installed theme still rotate — they just keep whatever theme is current. This is
-the same layout Omarchy already uses for user backgrounds, so wallpapers placed
-here also show up in the normal background switcher.
+For example, `spacePiano.png` selects the `tokyo-night` theme. If the folder name doesn't match an installed theme, the wallpaper changes and the current theme stays in place. Omarchy's background switcher also picks up files in this layout.
 
 ## Install
 
